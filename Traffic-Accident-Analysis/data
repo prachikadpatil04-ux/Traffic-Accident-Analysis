@@ -1,0 +1,5 @@
+accident_id,date,time,location,latitude,longitude,severity,vehicle_count,injury_count,fatality_count,weather,road_condition,cause,description
+ACC001,2024-01-15,14:30,"Main St & 5th Ave",40.7128,-74.0060,Minor,2,0,0,Clear,Dry,Rear-end collision,Two-vehicle accident with minor damage
+ACC002,2024-01-16,09:15,"Highway 101 NB",37.3382,-121.8863,Moderate,3,2,0,Rainy,Wet,Hydroplaning,Three-vehicle pile-up due to wet conditions
+ACC003,2024-01-17,22:45,"Oak Road",42.3601,-71.0589,Severe,4,5,1,Foggy,Wet,Speeding,Multi-vehicle crash with fatality
+ACC004,2024-01-18,11:20,"Commerce Blvd",34.0522,-118.2437,Minor,2,0,0,Sunny,Dry,Lane change violation,Minor sideswipe incident
